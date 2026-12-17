@@ -1,0 +1,10 @@
+{
+  "ActivationKey": "B",
+  "Control": true,
+  "Alt": true,
+  "Shift": false,
+  "PhaseSeconds": 4,
+  "WaveWidth": 52,
+  "AmbientStrength": 0.95,
+  "WaveStrength": 1.0
+}

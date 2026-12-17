@@ -1,0 +1,6 @@
+bin/
+obj/
+.build-profile/
+portable/
+release/
+.vs/
